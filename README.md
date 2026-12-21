@@ -3,9 +3,9 @@ About r-sps-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/r-sps-feedstock/blob/main/LICENSE.txt)
 
-Home: https://marberts.github.io/sps/, https://github.com/marberts/sps
+Home: https://codeberg.org/marberts/sps
 
-Package license: MIT
+Package license: GPL-3.0-or-later
 
 Summary: Sequential Poisson sampling is a variation of Poisson sampling for drawing probability-proportional-to-size samples with a given number of units, and is commonly used for price-index surveys. This package gives functions to draw stratified sequential Poisson samples according to the method by Ohlsson (1998, ISSN:0282-423X), as well as other order sample designs by Rosen (1997, <doi:10.1016/S0378-3758(96)00186-3>), and generate appropriate bootstrap replicate weights according to the generalized bootstrap method by Beaumont and Patak (2012, <doi:10.1111/j.1751-5823.2011.00166.x>).
 
@@ -122,6 +122,7 @@ mamba repoquery depends r-sps --channel conda-forge
 </details>
 
 
+
 About conda-forge
 =================
 
@@ -136,9 +137,7 @@ for each of the installable packages. Such a repository is known as a *feedstock
 A feedstock is made up of a conda recipe (the instructions on what and how to build
 the package) and the necessary configurations for automatic building using freely
 available continuous integration services. Thanks to the awesome service provided by
-[Azure](https://azure.microsoft.com/en-us/services/devops/), [GitHub](https://github.com/),
-[CircleCI](https://circleci.com/), [AppVeyor](https://www.appveyor.com/),
-[Drone](https://cloud.drone.io/welcome), and [TravisCI](https://travis-ci.com/)
+[Azure](https://azure.microsoft.com/en-us/services/devops/) and [GitHub](https://github.com/)
 it is possible to build and upload installable packages to the
 [conda-forge](https://anaconda.org/conda-forge) [anaconda.org](https://anaconda.org/)
 channel for Linux, Windows and OSX respectively.
